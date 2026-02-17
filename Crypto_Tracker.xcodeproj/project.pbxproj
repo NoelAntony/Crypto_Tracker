@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FC98DA052F44D4B3002F69FC /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = FC98DA042F44D4B3002F69FC /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		FC98D9F62F44C6FE002F69FC /* Crypto_Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Crypto_Tracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC98DA042F44D4B3002F69FC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		FC98D9ED2F44C6FE002F69FC = {
 			isa = PBXGroup;
 			children = (
+				FC98DA042F44D4B3002F69FC /* README.md */,
 				FC98D9F82F44C6FE002F69FC /* Crypto_Tracker */,
 				FC98D9F72F44C6FE002F69FC /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FC98DA052F44D4B3002F69FC /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
